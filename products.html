@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Mini Mart | Products</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="navbar"></div>
+
+    <main class="container section">
+      <h1>All Products</h1>
+      <p class="muted">Find student essentials by searching and filtering categories.</p>
+
+      <div class="toolbar">
+        <div style="flex: 1 1 240px">
+          <input id="searchInput" type="text" placeholder="Search products..." />
+        </div>
+        <div style="width: 220px">
+          <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="gadgets">Student Gadgets</option>
+            <option value="electronics">Electronics</option>
+            <option value="stationery">Stationery</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="productGrid" class="grid grid-4"></div>
+    </main>
+
+    <div id="footer"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

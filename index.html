@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Mini Mart | Home</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="navbar"></div>
+
+    <main class="container">
+      <section class="section" style="margin-top: 0.2rem;">
+        <h2 class="section-title" style="margin-bottom: 0.65rem;">Search Products</h2>
+        <form class="toolbar" action="products.html" method="GET" style="align-items: flex-end; margin-bottom: 0;">
+          <div style="flex: 1 1 340px;">
+            <input type="text" name="q" id="homeSearchInput" placeholder="Search gadgets, electronics, stationery..." required />
+          </div>
+          <button class="btn btn-primary" type="submit" style="padding: 0.7rem 1.1rem; white-space: nowrap;">
+            Search
+          </button>
+        </form>
+      </section>
+
+      <section class="hero">
+        <h1>Everything a Student Needs in One Place</h1>
+        <p>
+          Shop gadgets, electronics, and stationery curated for student life.
+          Affordable pricing, clean experience, and fast checkout.
+        </p>
+        <a class="btn btn-primary" href="products.html">Start Shopping</a>
+      </section>
+
+      <section class="section" style="margin-top: 1.2rem;">
+        <div class="promo-marquee card" role="region" aria-label="Student Mini Mart promotions">
+          <div class="promo-marquee__label">Student Deals</div>
+          <div class="promo-marquee__viewport" aria-hidden="true">
+            <div class="promo-marquee__track">
+              <div class="promo-marquee__group">
+                <a class="promo-marquee__item" href="student-gadgets.html">Student Gadgets under ₹2000</a>
+                <a class="promo-marquee__item" href="electronics.html">Chargers & Earbuds on Sale</a>
+                <a class="promo-marquee__item" href="stationery.html">Notes & Pens for Exams</a>
+                <a class="promo-marquee__item" href="products.html">New arrivals weekly</a>
+              </div>
+              <div class="promo-marquee__group">
+                <a class="promo-marquee__item" href="student-gadgets.html">Student Gadgets under ₹2000</a>
+                <a class="promo-marquee__item" href="electronics.html">Chargers & Earbuds on Sale</a>
+                <a class="promo-marquee__item" href="stationery.html">Notes & Pens for Exams</a>
+                <a class="promo-marquee__item" href="products.html">New arrivals weekly</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Top Categories</h2>
+        <div class="grid grid-3">
+          <a class="card category-card" href="student-gadgets.html">Student Gadgets</a>
+          <a class="card category-card" href="electronics.html">Electronics</a>
+          <a class="card category-card" href="stationery.html">Stationery</a>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Featured Products</h2>
+        <div id="featuredProducts" class="grid grid-4"></div>
+      </section>
+    </main>
+
+    <div id="footer"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

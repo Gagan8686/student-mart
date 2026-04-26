@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Mini Mart | Login</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="navbar"></div>
+
+    <main class="container section">
+      <h1>Login / Signup</h1>
+      <p class="muted">Authenticate with email and password.</p>
+
+      <div id="userInfo" class="card" style="margin-bottom: 1rem"></div>
+
+      <div class="split">
+        <section class="card">
+          <h2>Login</h2>
+          <form id="loginForm" class="form" novalidate>
+            <div class="field">
+              <label for="loginEmail">Email</label>
+              <input id="loginEmail" type="email" required />
+            </div>
+            <div class="field">
+              <label for="loginPassword">Password</label>
+              <input id="loginPassword" type="password" required />
+            </div>
+            <p id="loginError" class="error"></p>
+            <button class="btn btn-primary" type="submit">Login</button>
+          </form>
+        </section>
+
+        <section class="card">
+          <h2>Signup</h2>
+          <form id="signupForm" class="form" novalidate>
+            <div class="field">
+              <label for="signupEmail">Email</label>
+              <input id="signupEmail" type="email" required />
+            </div>
+            <div class="field">
+              <label for="signupPassword">Password</label>
+              <input id="signupPassword" type="password" required />
+            </div>
+            <p id="signupError" class="error"></p>
+            <button class="btn btn-primary" type="submit">Create Account</button>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <div id="footer"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

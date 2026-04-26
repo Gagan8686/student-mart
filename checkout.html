@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Mini Mart | Checkout</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="navbar"></div>
+
+    <main class="container section split">
+      <section class="card">
+        <h1>Checkout</h1>
+        <form id="checkoutForm" class="form">
+          <div class="field">
+            <label for="fullName">Full Name</label>
+            <input id="fullName" type="text" required />
+          </div>
+          <div class="field">
+            <label for="address">Address</label>
+            <textarea id="address" rows="3" required></textarea>
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" type="tel" required />
+          </div>
+          <div class="field">
+            <label for="payment">Payment Option</label>
+            <select id="payment" required>
+              <option value="cod">Cash on Delivery</option>
+              <option value="mock">Mock Payment Gateway</option>
+            </select>
+          </div>
+          <button class="btn btn-primary" type="submit">Place Order</button>
+          <div id="checkoutMsg"></div>
+        </form>
+      </section>
+
+      <aside class="card" style="height: fit-content">
+        <h2>Order Summary</h2>
+        <div id="checkoutSummary"></div>
+      </aside>
+    </main>
+
+    <div id="footer"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
